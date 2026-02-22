@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset files (add your own to data/Cities/)
+data/Cities/*.csv
+
+# Trained model artifacts
+models/
+
+# Run logs
+logs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+reading_reflections.ipynb
+
+# Virtual environments
+venv/
+.env/
+
+# macOS
+.DS_Store
