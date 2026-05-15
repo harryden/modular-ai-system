@@ -2,7 +2,7 @@
 
 A modular, scikit-learn–compatible implementation of clustering-based classifiers applied to urban air-quality data from five Chinese cities. The project demonstrates how unsupervised clustering algorithms (K-Means, GMM) can be adapted for supervised classification via majority-label assignment, and explores how model generalisation degrades across geographically distinct distributions.
 
-**Partner credit:** This project was completed in collaboration with [Partner Name].
+**Partner credit:** This project was completed in collaboration with Elvina Fahlgren.
 **Technical report:** See [`docs/report.pdf`](docs/report.pdf) for the full write-up.
 
 ---
