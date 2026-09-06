@@ -1,6 +1,11 @@
 # modular-ai-system
 
-A modular implementation of clustering-based classifiers applied to urban air-quality data from five Chinese cities. The project demonstrates how unsupervised clustering algorithms (K-Means, GMM) can be adapted for supervised classification via majority-label assignment, and examines model evaluation across geographically distinct distributions.
+An exercise in keeping an ML pipeline modular, config, preprocessing, training and
+evaluation kept separate, applied to classifying air pollution with clustering.
+
+Uses K-Means and GMM as classifiers via majority-label assignment on urban
+air-quality data from five Chinese cities, trained on two cities and tested on
+two others.
 
 **Partner credit:** This project was completed in collaboration with Elvina Fahlgren.
 **Technical report:** See [`docs/report.pdf`](docs/report.pdf) for the full write-up.
